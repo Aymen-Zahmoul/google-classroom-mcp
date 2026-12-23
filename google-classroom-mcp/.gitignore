@@ -1,0 +1,9 @@
+credentials.json
+token.json
+client_secret*.json
+downloads/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+.pytest_cache/

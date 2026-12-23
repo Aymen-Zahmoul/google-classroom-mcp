@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "google-classroom-mcp"
+version = "1.0.0"
+description = "Read-only Google Classroom server for the Model Context Protocol"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Aymen Zahmoul" }]
+requires-python = ">=3.10"
+keywords = ["mcp", "google-classroom", "claude", "education"]
+dependencies = ["mcp>=2,<3", "google-api-python-client>=2", "google-auth-oauthlib>=1", "pypdf>=4"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+classroom-mcp = "classroom_mcp.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/classroom_mcp"]
